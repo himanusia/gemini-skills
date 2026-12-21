@@ -1,0 +1,15 @@
+[submodule "skills/blind-visual-qa-swarm"]
+	path = skills/blind-visual-qa-swarm
+	url = https://github.com/himanusia/blind-visual-qa-swarm.git
+[submodule "skills/gemini-desktop-ctl"]
+	path = skills/gemini-desktop-ctl
+	url = https://github.com/himanusia/gemini-desktop-ctl.git
+[submodule "skills/gemini-loop"]
+	path = skills/gemini-loop
+	url = https://github.com/himanusia/gemini-loop.git
+[submodule "skills/gemini-orca-skills"]
+	path = skills/gemini-orca-skills
+	url = https://github.com/himanusia/gemini-orca-skills.git
+[submodule "skills/human-demo-recorder"]
+	path = skills/human-demo-recorder
+	url = https://github.com/himanusia/human-demo-recorder.git
