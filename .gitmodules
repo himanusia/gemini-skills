@@ -16,3 +16,6 @@
 [submodule "skills/anime-film-craft-analysis"]
 	path = skills/anime-film-craft-analysis
 	url = https://github.com/himanusia/anime-film-craft-analysis.git
+[submodule "skills/github-app-gated-merge"]
+	path = skills/github-app-gated-merge
+	url = https://github.com/himanusia/github-app-gated-merge.git
