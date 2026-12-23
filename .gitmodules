@@ -13,3 +13,6 @@
 [submodule "skills/human-demo-recorder"]
 	path = skills/human-demo-recorder
 	url = https://github.com/himanusia/human-demo-recorder.git
+[submodule "skills/anime-film-craft-analysis"]
+	path = skills/anime-film-craft-analysis
+	url = https://github.com/himanusia/anime-film-craft-analysis.git
